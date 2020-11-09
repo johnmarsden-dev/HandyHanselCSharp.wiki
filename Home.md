@@ -2,7 +2,7 @@ Welcome to the HandyHanselCSharp wiki!
 
 This wiki will lay out a few things necessary for any work on this Bot.
 
-First, setting up your Dev Environment. To work on this bot for Handy Hangout Studios, you will need the Lead Dev's permission. The lead dev on this project is @fireflamemm. If you get permission from him he will send you all needed information through some private medium. However, if you are looking to copy this bot, you will need to independently find these dev variables. All of those variables will be discussed in the [Configuration]() section.
+First, setting up your Dev Environment. To work on this bot for Handy Hangout Studios, you will need the Lead Dev's permission. The lead dev on this project is @fireflamemm. If you get permission from him he will send you all needed information through some private medium. However, if you are looking to copy this bot, you will need to independently find these dev variables. All of those variables will be discussed in the [Configuration](https://github.com/Handy-Hangout-Studios/HandyHanselCSharp/wiki/Configuration) section.
 
 Second, the contribution process. No one is allowed to push their changes directly to the master branch as we have a CD pipeline that will deploy the newly updated bot and if any breaking changes were made the bot is now no longer in production. Not a good thing. To make changes to the bot, you will need to follow the process outlined in the [Contribution Guide(lines)]() section.
 
